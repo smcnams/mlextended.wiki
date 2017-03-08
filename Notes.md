@@ -64,7 +64,7 @@ Both visualizations show total CO2 emissions from the year 1899 to 2013. The US 
 	
 **Create an interactive visual that expresses temperature change over time in the US and China**
 
-**Gather data on government expenditure and what each country is spending on green power**
+**Gather data on government expenditure and what each country is spending on reducing CO2 emissions**
 	
 **Think of using cross-validation for the machine learning portion of the project**
 
