@@ -68,6 +68,7 @@ Both visualizations show total CO2 emissions from the year 1899 to 2013. The US 
 	
 **Think of using cross-validation for the machine learning portion of the project**
 
+
 Citations:
 
 "Country Greenhouse Gas Emissions." Country Greenhouse Gas Emissions Data. World Resources Institute, Apr. 2014. Web. 06 Mar. 2017.
