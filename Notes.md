@@ -1,3 +1,4 @@
+[Google docs link](https://docs.google.com/document/d/1_RoKY2Fe0uLl8yWrubobbmxtfXG625k1vn4_r5LhA3I/edit)
 Climate Change: Difference in Land Temperature and CO2 Emissions between the US and China
 
 I gathered data posted on Kaggle from Berkeley Earth, which is affiliated with Lawrence Berkeley National Laboratory. Some say climate change is the biggest threat of our age while others say it’s a myth based on dodgy science. This project proposes to reveal facts based on data that dates back to the year 1743 up to 2013. The Berkeley Earth Surface Temperature Study combines 1.6 billion temperature reports from 16 pre-existing archives.
